@@ -73,7 +73,7 @@ BindGlobal( "ResClassesTestExamples",
     ResClassesDoThingsToBeDoneBeforeTest();
     path := GAPInfo.PackagesInfo.("resclasses")[1].InstallationPath;
     RunExamples(ExtractExamples(Concatenation(path,"/doc"),
-                                "main.xml",[],"Chapter"),
+                                "_main.xml",[],"Chapter"),
                 rec( width := 75, compareFunction := "uptowhitespace" ) );
     ResClassesDoThingsToBeDoneAfterTest();
   end );

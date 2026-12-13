@@ -7,5 +7,19 @@ if fail = LoadPackage("AutoDoc", ">= 2016.01.21") then
     Error("AutoDoc 2016.01.21 or newer is required");
 fi;
 
-AutoDoc(rec( gapdoc := rec( main := "main.xml" ),
-             scaffold := rec( MainPage := false ) ));
+AutoDoc(rec(
+    scaffold := rec(
+        includes := [
+            "resclass.xml",
+            "fixedrep.xml",
+            "z_pi.xml",
+            "resclaux.xml",
+        ],
+        bib := "resclassesbib.xml",
+        entities := rec(
+            GAP := "<Package>GAP</Package>",
+            RCWA := "<Package>RCWA</Package>",
+            ResClasses := "<Package>ResClasses</Package>",
+        ),
+    ),
+));
