@@ -12,10 +12,11 @@
 <Section Label="sec:Requirements">
 <Heading>Requirements</Heading>
 
-This version of &ResClasses; needs at least &GAP;&nbsp;4.9.0,
-<Package>Polycyclic</Package>&nbsp;2.11&nbsp;<Cite Key="Polycyclic"/>,
-&GAPDoc;&nbsp;1.5.1&nbsp;<Cite Key="GAPDoc"/> and
-<Package>Utils</Package>&nbsp;0.40&nbsp;<Cite Key="Utils"/>.
+The &ResClasses; package needs the recent version of &GAP; and recent
+versions of the packages
+<Package>Polycyclic</Package>&nbsp;<Cite Key="Polycyclic"/>,
+&GAPDoc;&nbsp;<Cite Key="GAPDoc"/> and
+<Package>Utils</Package>&nbsp;<Cite Key="Utils"/>.
 It can be used on all platforms for which &GAP; is available.
 &ResClasses; is completely written in the &GAP; language and does
 neither contain nor require external binaries.
@@ -23,8 +24,8 @@ neither contain nor require external binaries.
 </Section>
 
 <!-- #################################################################### -->
-<Section Label="sec:Installation">
 
+<Section Label="sec:Installation">
 <Heading>Installation</Heading>
 
 Like any other &GAP; package, &ResClasses; is usually installed in the
