@@ -193,7 +193,7 @@ Version history of the ResClasses package
 - Residue class unions of GF(p)[x] and polynomials with coefficients in
   GF(p)[x] are `View'ed in a much nicer way.
 
-- A number of smaller improvements has been made.
+- A number of smaller improvements have been made.
 
 - The CVS revision entries have been removed from the source files.
 
@@ -268,7 +268,7 @@ Further changes are:
 - The support for residue class unions of polynomial rings GF(q)[x] has
   been improved. For example there are now methods for `SplittedClass'
   and `RandomPartitionIntoResidueClasses' which are applicable to residue
-  classes of GF(q)[x] resp. to GF(q)[x] itself. Further the `Viev'ing and
+  classes of GF(q)[x] resp. to GF(q)[x] itself. Further the `View'ing and
   `Display' format for residue class unions of GF(q)[x] has been
   improved.
 
@@ -407,7 +407,7 @@ are needed by RCWA.
 - A function `AllResidueClassesModulo' has been added.
 
 - Support for unions of residue classes with fixed representatives has been
-  added. These domains behave different than `ordinary' unions of residue
+  added. These domains behave differently than `ordinary' unions of residue
   classes:
 
   1. They behave like sets of single residue classes with fixed

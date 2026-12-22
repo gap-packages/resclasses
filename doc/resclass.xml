@@ -390,7 +390,7 @@ gap> Sum(List(last2,Density));
         Label="of the integers, by residue classes with given moduli"/>
   <Returns>
     in the first form a cover of the integers by residue classes with moduli
-    <A>moduli</A> if such cover exists, and <C>fail</C> otherwise;
+    <A>moduli</A> if such a cover exists, and <C>fail</C> otherwise;
     in the second form a list of all covers of the integers by residue
     classes with moduli <A>moduli</A>.
   </Returns>
@@ -449,7 +449,7 @@ methods for the operations <C>Iterator</C> and <C>NextIterator</C>.
 <Section Label="sec:ResidueClassUnionsOfZxZ">
 <Heading>On residue class unions of <M>&ZZ;^2</M></Heading>
 
-Residue class unions of <M>&ZZ;^2</M> are treated similar as those of any
+Residue class unions of <M>&ZZ;^2</M> are treated similarly to those of any
 other ring. Also there is roughly the same functionality available for them.
 However there are some differences and a few additional features, which are
 described in this section. <P/>

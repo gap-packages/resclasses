@@ -35,7 +35,7 @@ ArchiveURL      := Concatenation( ~.SourceRepository.URL,
                                  "/resclasses-", ~.Version ),
 ArchiveFormats   := ".tar.gz",
 
-AbstractHTML     := Concatenation("This package permits to compute with set-theoretic ",
+AbstractHTML     := Concatenation("This package permits one to compute with set-theoretic ",
                                   "unions of residue classes of&nbsp;Z and a few other rings. ",
                                   "In particular it provides methods for computing unions, ",
                                   "intersections and differences of these sets."),
