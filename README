@@ -4,7 +4,7 @@
 
                            -- A GAP 4 Package --
 
-         Author and Maintainer:  Stefan Kohl, sk239@st-andrews.ac.uk
+      Author and Maintainer:  Stefan Kohl, https://stefan-kohl.github.io/
 
 
                                   Abstract
@@ -23,11 +23,11 @@ viewer.
 
                                 Requirements
 
-This version of  ResClasses  needs  GAP >=4.9.0,  GAPDoc >=1.5.1,  Polycyclic 
->=2.11 and Utils >=0.40.  All required packages are already present in an up-
-to-date standard  GAP installation.  ResClasses can be used on  all platforms
-for which GAP is available.  It is completely written in the GAP language and
-does neither contain nor require external binaries.
+This version of ResClasses needs the current version of GAP and current  ver-
+sions of the packages GAPDoc, Polycyclic and Utils. All required packages are
+already present in  an up-to-date standard  GAP installation.  ResClasses can
+be used on all platforms for which GAP is available. It is completely written
+in the GAP language and does neither contain nor require external binaries.
 
 
                                 Installation

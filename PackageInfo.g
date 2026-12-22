@@ -8,8 +8,8 @@ SetPackageInfo( rec(
 
 PackageName      := "ResClasses",
 Subtitle         := "Set-Theoretic Computations with Residue Classes",
-Version          := "4.8.0",
-Date             := "12/10/2026", # dd/mm/yyyy format
+Version          := "4.8.1",
+Date             := "22/12/2026", # dd/mm/yyyy format
 License          := "GPL-2.0-or-later",
 Persons          := [
                       rec( LastName      := "Kohl",
